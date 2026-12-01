@@ -66,7 +66,7 @@ namespace Monogame_1___Adding_Content
             // TODO: Add your drawing code here
             _spriteBatch.Begin();
             _spriteBatch.Draw(backgroundTexture, new Vector2(0, 0), Color.White);
-            _spriteBatch.Draw(purpleplanetTexure, new Vector2(10, 10), Color.White);
+            _spriteBatch.Draw(purpleplanetTexure, new Vector2(677, 51), Color.White);
             //_spriteBatch.Draw(dinoTexture, new Vector2(10, 10), Color.White);
             ////_spriteBatch.Draw(dinoTexture, new Vector2(350, 195), Color.Red);
             //_spriteBatch.Draw(rickTexture, new Vector2(410, 200), Color.White);
